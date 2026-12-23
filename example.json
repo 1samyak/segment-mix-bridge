@@ -1,0 +1,30 @@
+{
+  "segments": [
+    {
+      "name": "A",
+      "prior_revenue": 100,
+      "current_revenue": 120,
+      "prior_profit": 20,
+      "current_profit": 30
+    },
+    {
+      "name": "B",
+      "prior_revenue": 80,
+      "current_revenue": 90,
+      "prior_profit": 8,
+      "current_profit": 9
+    }
+  ],
+  "prior": {
+    "reported_revenue": 170,
+    "reported_profit": 25,
+    "revenue_reconciling_item": -10,
+    "profit_reconciling_item": -3
+  },
+  "current": {
+    "reported_revenue": 200,
+    "reported_profit": 34,
+    "revenue_reconciling_item": -10,
+    "profit_reconciling_item": -5
+  }
+}
